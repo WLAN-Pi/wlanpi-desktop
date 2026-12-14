@@ -3,6 +3,8 @@
 wlanpi-desktop is the Debian package for a minimal desktop on the WLAN Pi:
 Openbox and LXPanel, off by default, managed with the `wlanpi-gui` command.
 
+Follow the org-wide agent guidance in [WLAN-Pi/developers](https://github.com/WLAN-Pi/developers/blob/main/agents/AGENTS.md).
+
 ## Every change
 
 - Comments explain why, not what. Keep a comment only for what the code
